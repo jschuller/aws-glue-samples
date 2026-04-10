@@ -1,4 +1,4 @@
-﻿<project
+<project
 		xmlns="http://maven.apache.org/POM/4.0.0"
 		xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
 		xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
@@ -12,11 +12,11 @@
 	<properties>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<jdk.version>1.8</jdk.version>
-		<hadoop.version>3.2.1</hadoop.version>
+		<hadoop.version>3.4.0</hadoop.version>
 		<awssdk.version>1.11.375</awssdk.version>
 		<httpclient.version>4.5.13</httpclient.version>
-		<jackson.version>2.10.5</jackson.version>
-		<jackson.databind.version>2.10.5.1</jackson.databind.version>
+		<jackson.version>2.18.6</jackson.version>
+		<jackson.databind.version>2.12.7.1</jackson.databind.version>
 	</properties>
 	<dependencyManagement>
 		<dependencies>
